@@ -1,2 +1,2 @@
-# AIC2026-Semcom_-_robot_arm
-Targeting robotic arm-assisted test tube storage, this work addresses action lag under low bandwidth, low accuracy under high packet loss, and weak cross-scenario transfer in cloud-based VLA schemes. A 6G semantic communication method for end-edge-cloud collaboration is proposed and validated via a test tube cross-frame transfer task.
+本作品面向未来生命科学智能实验室的具身智能自主作业需求，针对现有云端视觉—语言—动作（Vision-Language-Action，VLA）模型驱动的机器人系统在无线通信条件下传输带宽受限、动作响应滞后及任务可靠性不足等问题，提出一种6G语义通信赋能的端—边—云协同具身智能方案。围绕试管跨架转移、滴管液体转移、洗瓶定向喷水和板面擦拭四项任务开展典型场景验证。
+具体而言，本作品构建“端侧多模态感知—边缘任务导向语义编码—云端智能决策—动作指令回传执行”的端到端闭环系统。首先，端侧机械臂通过视觉传感器采集环境信息并同步获取机械臂状态数据，实现多模态感知信息实时采集与汇聚。其次，边缘侧引入6G语义通信技术，部署轻量化视频语义编码模型，提取并高效传输任务关键语义信息，降低无线传输开销并保障云端智能决策所需关键视觉信息。最后，云端将重建画面与同帧机械臂状态对齐，试管跨架转移任务采用ACT策略预测动作序列，滴管液体转移、洗瓶定向喷水和板面擦拭任务采用各自的FTP-1策略，进一步融合双路触觉与任务指令，生成动作序列并实时回传至机械臂执行，形成感知、通信、决策与执行的动态闭环，实现限带宽条件下具身智能任务的连续、精准操作。
