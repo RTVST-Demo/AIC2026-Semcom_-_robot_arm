@@ -1,94 +1,25 @@
-<!doctype html>
-<html lang="zh-CN">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="智联具身：面向生命科学智能实验室的端—边—云协同语义通信与机器人自主作业四任务验证。">
-  <title>智联具身｜AI+6G 语义通信自主作业</title>
-  <style>
-    :root{font-family:"Microsoft YaHei","PingFang SC",system-ui,sans-serif;color:#19324a;background:#f4f8fc;line-height:1.65}
-    *{box-sizing:border-box}body{margin:0}a{color:inherit}main{max-width:1380px;margin:auto;padding:0 28px 80px}
-    .hero{background:linear-gradient(125deg,#08294c,#126a9d 64%,#18a6b2);color:white;padding:68px 28px 62px;text-align:center}
-    .hero-inner{max-width:1380px;margin:auto}.eyebrow{letter-spacing:.18em;font-size:.86rem;opacity:.82;margin:0 0 18px}
-    h1{font-size:clamp(.68rem,2.34vw,2.55rem);line-height:1.25;white-space:nowrap;letter-spacing:-.035em;margin:0 auto 17px;font-weight:750}
-    .hero p:last-child{font-size:clamp(.9rem,1.35vw,1.14rem);margin:0;color:#d8f4ff}
-    section{padding-top:60px}h2{font-size:clamp(1.45rem,2.1vw,2rem);line-height:1.3;margin:0 0 22px;color:#0d4a76}
-    .section-lead{color:#526a7d;margin:-10px 0 25px}.abstract{background:#fff;border:1px solid #dbe8f1;border-left:5px solid #13a4b7;border-radius:14px;padding:26px 30px;box-shadow:0 12px 32px #1645670b}
-    .abstract p{margin:0 0 13px}.abstract p:last-child{margin:0}.note{color:#557086;font-size:.9rem}
-    .pipeline{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:22px}.step{background:#e8f4fb;border-radius:12px;padding:17px 14px;text-align:center;color:#155277;font-weight:700}
-    .task-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}.task-card{background:#fff;border:1px solid #dce8f0;border-radius:16px;overflow:hidden;box-shadow:0 8px 24px #1645670b;min-width:0}
-    .task-card img{width:100%;height:205px;object-fit:cover;display:block;background:#dce9f2}.task-copy{padding:15px 16px 18px}.task-copy h3{font-size:1.05rem;color:#0d4a76;margin:0 0 6px}.task-copy p{font-size:.88rem;color:#587083;margin:0;min-height:3em}
-    .results{display:grid;gap:24px}.result-task{background:#fff;border:1px solid #dce8f0;border-radius:18px;padding:25px;box-shadow:0 8px 24px #1645670a}.result-task h3{margin:0 0 8px;color:#0d4a76;font-size:1.25rem}
-    .chart-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px;margin-top:20px}.chart-card{border:1px solid #e4edf4;border-radius:12px;padding:14px;min-width:0}.chart-card h4{font-size:.98rem;margin:0 0 8px;color:#284a63}.chart-card svg{display:block;width:100%;height:auto;overflow:visible}
-    .legend{display:flex;gap:18px;align-items:center;font-size:.82rem;color:#526a7d}.legend span::before{content:"";display:inline-block;width:13px;height:3px;vertical-align:middle;margin-right:5px;background:var(--c)}
-    footer{margin-top:70px;border-top:1px solid #d7e6ef;padding:26px 0;text-align:center;color:#688092;font-size:.88rem}
-    @media(max-width:1000px){.task-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.chart-grid{grid-template-columns:1fr}.chart-card svg{max-width:600px;margin:auto}}
+
     @media(max-width:620px){main{padding:0 16px 50px}.hero{padding:50px 10px 45px}.eyebrow{font-size:.7rem}.task-grid{gap:8px}.task-card img{height:130px}.task-copy{padding:11px}.task-copy h3{font-size:.9rem}.task-copy p{font-size:.76rem}.pipeline{grid-template-columns:repeat(2,1fr)}.abstract{padding:20px}.result-task{padding:16px}}
   </style>
 </head>
-<body>
-  <header class="hero"><div class="hero-inner">
-    <p class="eyebrow">AIC2026 · AI+6G 青年创新创业大赛</p>
-    <h1>智联具身：面向生命科学智能实验室的端—边—云协同语义通信</h1>
-    <p>以任务有效信息驱动无线传输，以实时一致观测支撑机器人自主作业</p>
-  </div></header>
-  <main>
-    <section aria-labelledby="abstract-title">
-      <h2 id="abstract-title">作品摘要</h2>
       <div class="abstract">
-        <p>面向生命科学智能实验室中高频、精细的机械臂作业，本项目构建“端侧多模态感知—边缘视频语义编码—云端操作策略推理—动作回传执行”的协同闭环。边缘节点压缩腕部视频，降低视觉上行负载；云端结合时间对齐的画面、机器人状态及任务所需触觉信息，生成对应动作；端侧核对参考观测与动作有效期后执行。</p>
-        <p>系统以<strong>试管跨架转移、滴管液体转移、洗瓶定向喷水、板面擦拭</strong>四项任务验证通信与操作策略的协同效果。下方曲线来自四任务实测结果，对比语义传输与 H.264 在不同上行码率下的动作预测误差。曲线横坐标统一为<strong>实测上行 IPv4 码率（kbit/s）</strong>。</p>
+        <p><strong>摘要：本作品面向未来生命科学智能实验室的具身智能自主作业需求，针对现有云端视觉—语言—动作（Vision-Language-Action，VLA）模型驱动的机器人系统在无线通信条件下传输带宽受限、<p>
+          动作响应滞后及任务可靠性不足等问题，提出一种6G语义通信赋能的端—边—云协同具身智能方案。围绕试管跨架转移、滴管液体转移、洗瓶定向喷水和板面擦拭四项任务开展典型场景验证。<p>
+          具体而言，本作品构建“端侧多模态感知—边缘任务导向语义编码—云端智能决策—动作指令回传执行”的端到端闭环系统。首先，端侧机械臂通过视觉传感器采集环境信息并同步获取机械臂状态数据，<p>
+          实现多模态感知信息实时采集与汇聚。其次，边缘侧引入6G语义通信技术，部署轻量化视频语义编码模型，提取并高效传输任务关键语义信息，降低无线传输开销并保障云端智能决策所需关键视觉信息。<p>
+          最后，云端将重建画面与同帧机械臂状态对齐，试管跨架转移任务采用ACT策略预测动作序列，滴管液体转移、洗瓶定向喷水和板面擦拭任务采用各自的FTP-1策略，进一步融合双路触觉与任务指令，<p>
+          生成动作序列并实时回传至机械臂执行，形成感知、通信、决策与执行的动态闭环，实现限带宽条件下具身智能任务的连续、精准操作。<p>
+        <p><strong>摘要：</strong>本作品面向未来生命科学智能实验室的具身智能自主作业需求，针对现有云端视觉—语言—动作（Vision-Language-Action，VLA）模型驱动的机器人系统在无线通信条件下传输带宽受限、动作响应滞后及任务可靠性不足等问题，提出一种6G语义通信赋能的端—边—云协同具身智能方案。围绕试管跨架转移、滴管液体转移、洗瓶定向喷水和板面擦拭四项任务开展典型场景验证。</p>
+        <p>具体而言，本作品构建“端侧多模态感知—边缘任务导向语义编码—云端智能决策—动作指令回传执行”的端到端闭环系统。首先，端侧机械臂通过视觉传感器采集环境信息并同步获取机械臂状态数据，实现多模态感知信息实时采集与汇聚。其次，边缘侧引入6G语义通信技术，部署轻量化视频语义编码模型，提取并高效传输任务关键语义信息，降低无线传输开销并保障云端智能决策所需关键视觉信息。最后，云端将重建画面与同帧机械臂状态对齐，试管跨架转移任务采用ACT策略预测动作序列，滴管液体转移、洗瓶定向喷水和板面擦拭任务采用各自的FTP-1策略，进一步融合双路触觉与任务指令，生成动作序列并实时回传至机械臂执行，形成感知、通信、决策与执行的动态闭环，实现限带宽条件下具身智能任务的连续、精准操作。</p>
       </div>
-      <div class="pipeline" aria-label="端边云业务流程"><div class="step">端侧感知与执行</div><div class="step">边缘语义编码</div><div class="step">云端策略推理</div><div class="step">动作回传与校验</div></div>
-    </section>
-    <section aria-labelledby="tasks-title">
-      <h2 id="tasks-title">四项自主作业任务</h2>
-      <p class="section-lead">四段动图在桌面端保持同一行，点击浏览器缩放可查看操作细节。</p>
-      <div class="task-grid">
-        <article class="task-card"><img src="assets/tube.gif" alt="试管跨架转移操作动图" loading="lazy"><div class="task-copy"><h3>试管跨架转移</h3><p>抓取试管、跨架搬运、对孔插放与稳定释放。</p></div></article>
-        <article class="task-card"><img src="assets/pipette.gif" alt="滴管液体转移操作动图" loading="lazy"><div class="task-copy"><h3>滴管液体转移</h3><p>对准目标容器，完成吸取、移动与定量滴放。</p></div></article>
-        <article class="task-card"><img src="assets/spraying.gif" alt="洗瓶定向喷水操作动图" loading="lazy"><div class="task-copy"><h3>洗瓶定向喷水</h3><p>调整喷嘴姿态并控制挤压、喷水与释放。</p></div></article>
-        <article class="task-card"><img src="assets/wiping.gif" alt="板面擦拭操作动图" loading="lazy"><div class="task-copy"><h3>板面擦拭</h3><p>保持接触状态，完成板面覆盖和换向擦拭。</p></div></article>
-      </div>
-    </section>
-    <section aria-labelledby="results-title">
       <h2 id="results-title">四任务实测曲线</h2>
       <p class="section-lead">每项任务分别展示位置、旋转与夹爪动作误差。横坐标均为实测上行 IPv4 码率，点旁标注编码 QP；误差越低越好。</p>
       <div class="results" id="results"></div>
+      <p class="section-lead">每张性能图分别展示位置、旋转与夹爪动作误差。横坐标均为实测上行 IPv4 码率，点旁标注编码 QP；误差越低越好。</p>
+      <div class="results" id="results">
+        <article class="result-task"><h3>试管跨架转移</h3><figure><a href="tube_rate_error.png" target="_blank" rel="noopener"><img src="tube_rate_error.png" alt="试管跨架转移任务的三幅性能曲线" loading="lazy"></a></figure></article>
+        <article class="result-task"><h3>滴管液体转移</h3><figure><a href="wash_bottle_rate_error.png" target="_blank" rel="noopener"><img src="wash_bottle_rate_error.png" alt="滴管液体转移任务的三幅性能曲线" loading="lazy"></a></figure></article>
+        <article class="result-task"><h3>洗瓶定向喷水</h3><figure><a href="spraying_rate_error.png" target="_blank" rel="noopener"><img src="spraying_rate_error.png" alt="洗瓶定向喷水任务的三幅性能曲线" loading="lazy"></a></figure></article>
+        <article class="result-task"><h3>板面擦拭</h3><figure><a href="blackbord_rate_error.png" target="_blank" rel="noopener"><img src="blackbord_rate_error.png" alt="板面擦拭任务的三幅性能曲线" loading="lazy"></a></figure></article>
+      </div>
       <p class="note">数据来源：results_overlap_v1/summary/all_measurements.csv。曲线反映固定回放与策略预测实验，不直接代表四项任务的实体执行成功率。</p>
-    </section>
-    <footer>© 2026 智联具身 · AIC2026</footer>
-  </main>
-  <script src="assets/measurements.js"></script>
-  <script>
-    const tasks=[['tube','试管跨架转移'],['spraying','洗瓶定向喷水'],['blackbord','板面擦拭'],['wash_bottle','滴管液体转移']];
-    const metrics=[['position','位置误差','mm'],['rotation','旋转误差','°'],['gripper','夹爪动作误差','MAE']];
-    const NS='http://www.w3.org/2000/svg';
-    function el(tag,attrs={},text=''){const node=document.createElementNS(NS,tag);for(const [key,value] of Object.entries(attrs))node.setAttribute(key,value);if(text!==undefined)node.textContent=text;return node}
-    function chart(rows,key,unit){
-      const w=420,h=300,L=54,R=14,T=22,B=58,plotW=w-L-R,plotH=h-T-B;
-      const vals=rows.map(r=>Number(r[key]));const rates=rows.map(r=>Number(r.rate));
-      let minX=Math.min(...rates),maxX=Math.max(...rates),minY=Math.min(...vals),maxY=Math.max(...vals);
-      const dx=Math.max((maxX-minX)*.08,1),dy=Math.max((maxY-minY)*.13,.01);minX-=dx;maxX+=dx;minY=Math.max(0,minY-dy);maxY+=dy;
-      const x=v=>L+(v-minX)/(maxX-minX)*plotW,y=v=>T+plotH-(v-minY)/(maxY-minY)*plotH;
-      const svg=el('svg',{viewBox:`0 0 ${w} ${h}`,role:'img','aria-label':`横坐标为实测上行IPv4码率，纵坐标为${key}误差`});
-      for(let i=0;i<=4;i++){let xx=L+i*plotW/4,yy=T+i*plotH/4;
-        svg.append(el('line',{x1:xx,y1:T,x2:xx,y2:T+plotH,stroke:'#e6edf3'}),el('line',{x1:L,y1:yy,x2:L+plotW,y2:yy,stroke:'#e6edf3'}));
-        svg.append(el('text',{x:xx,y:T+plotH+20,'text-anchor':'middle',fill:'#62798b','font-size':11},(minX+i*(maxX-minX)/4).toFixed(0)));
-        svg.append(el('text',{x:L-7,y:yy+4,'text-anchor':'end',fill:'#62798b','font-size':11},(maxY-i*(maxY-minY)/4).toFixed(key==='gripper'?1:2)));
-      }
-      for(const [codec,color] of [['h264','#15967f'],['semantic','#d63b56']]){
-        const points=rows.filter(r=>r.codec===codec).sort((a,b)=>a.rate-b.rate);
-        svg.append(el('polyline',{points:points.map(r=>`${x(r.rate)},${y(r[key])}`).join(' '),fill:'none',stroke:color,'stroke-width':2.7,'stroke-linecap':'round','stroke-linejoin':'round'}));
-        for(const r of points){const c=el('circle',{cx:x(r.rate),cy:y(r[key]),r:4.8,fill:color});c.append(el('title',{},`${codec==='h264'?'H.264':'语义传输'} · QP ${r.qp}\n上行码率 ${r.rate.toFixed(1)} kbit/s\n误差 ${Number(r[key]).toFixed(2)} ${unit}`));svg.append(c)}
-      }
-      svg.append(el('text',{x:w/2,y:h-7,'text-anchor':'middle',fill:'#35516a','font-size':12},'实测上行 IPv4 码率 (kbit/s)'));
-      return svg;
-    }
-    const root=document.getElementById('results');
-    for(const [id,name] of tasks){const rows=window.measurements.filter(r=>r.task===id);const box=document.createElement('article');box.className='result-task';
-      box.innerHTML=`<h3>${name}</h3><div class="legend"><span style="--c:#15967f">H.264</span><span style="--c:#d63b56">语义传输</span></div>`;
-      const grid=document.createElement('div');grid.className='chart-grid';for(const [key,label,unit] of metrics){const card=document.createElement('div');card.className='chart-card';const title=document.createElement('h4');title.textContent=`${label} (${unit})`;card.append(title,chart(rows,key,unit));grid.append(card)}box.append(grid);root.append(box)}
-  </script>
-</body>
-</html>
