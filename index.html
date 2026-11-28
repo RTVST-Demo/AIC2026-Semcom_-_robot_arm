@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>面向具身智能的端—边—云协同 6G 语义通信</title>
+<title>面向具身智能的端—边—云协同6G语义通信</title>
 <style>
 :root{--ink:#202322;--muted:#666b68;--line:#dce0dc;--green:#3b6452}*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:#fff;color:var(--ink);font:17px/1.9 "Segoe UI","Microsoft YaHei",sans-serif}a{color:inherit;text-decoration:none}header{border-bottom:1px solid var(--line)}nav{max-width:1240px;margin:auto;padding:22px 36px;display:flex;justify-content:space-between;align-items:center;gap:24px}.brand{font-size:19px;font-weight:650;letter-spacing:-.5px}.brand span{font-weight:400;color:var(--muted);margin-left:14px;font-size:14px}.links{display:flex;gap:28px;font-size:14px}.links a:hover{color:var(--green)}main{max-width:1240px;margin:auto;padding:0 36px}.hero{max-width:1000px;margin:85px auto 46px}.eyebrow{font-size:13px;letter-spacing:.16em;color:var(--green);text-transform:uppercase;margin:0 0 24px}h1{font-size:clamp(32px,4.4vw,57px);line-height:1.35;letter-spacing:-.04em;font-weight:500;margin:0 0 30px}.meta{display:flex;gap:30px;color:var(--muted);font-size:14px;border-top:1px solid var(--line);padding-top:20px}.lead{max-width:800px;margin:40px auto 55px;font-size:20px;line-height:1.9}
 .showcase {
@@ -32,33 +32,38 @@
 <body>
 <header><nav aria-label="主导航"><a class="brand" href="#">RTVST<span>Embodied Intelligence</span></a><div class="links"><a href="#demos">任务演示</a><a href="#architecture">系统架构</a></div></nav></header>
 <main>
-<div class="hero"><p class="eyebrow">AIC2026 · Semantic Communication</p><h1>面向具身智能的<br>端—边—云协同 6G 语义通信</h1><div class="meta"><span>AIC2026 语义通信赛道</span></div></div>
-<p class="lead">面向生命科学实验室的自主作业，本项目构建端—边—云协同系统，在受限的无线上行链路中优先传输与操作相关的视觉信息，为云端视觉—语言—动作（VLA）模型提供决策依据。</p>
+<div class="hero"><p class="eyebrow"> </p><h1>面向具身智能的<br>端—边—云协同6G语义通信</h1><div class="meta"><span> </span></div></div>
+<p class="lead">本作品面向未来生命科学智能实验室的具身智能自主作业需求，针对现有云端视觉—语言—动作（Vision-Language-Action，VLA）模型驱动的机器人系统在无线通信条件下传输带宽受限、
+    动作响应滞后及任务可靠性不足等问题，提出一种6G语义通信赋能的端—边—云协同具身智能方案。围绕试管跨架转移、滴管液体转移、洗瓶定向喷水和板面擦拭四项任务开展典型场景验证。
+    具体而言，本作品构建“端侧多模态感知—边缘任务导向语义编码—云端智能决策—动作指令回传执行”的端到端闭环系统。首先，端侧机械臂通过视觉传感器采集环境信息并同步获取机械臂状态数据，
+    实现多模态感知信息实时采集与汇聚。其次，边缘侧引入6G语义通信技术，部署轻量化视频语义编码模型，提取并高效传输任务关键语义信息，降低无线传输开销并保障云端智能决策所需关键视觉信息。
+    最后，云端将重建画面与同帧机械臂状态对齐，试管跨架转移任务采用ACT策略预测动作序列，滴管液体转移、洗瓶定向喷水和板面擦拭任务采用各自的FTP-1策略，进一步融合双路触觉与任务指令，
+    生成动作序列并实时回传至机械臂执行，形成感知、通信、决策与执行的动态闭环，实现限带宽条件下具身智能任务的连续、精准操作。</p>
 <section id="demos" class="showcase" aria-labelledby="demo-title">
   <h2 id="demo-title">实机任务演示</h2>
   <article class="task" aria-labelledby="task-1">
-    <h3 id="task-1">试管跨架精准转移</h3>
+    <h3 id="task-1">试管跨架转移</h3>
     <p class="task-description">机械臂将试管从原架取出，对准目标孔位后插放。</p>
     <div class="stage">
       <video src="移试管.mp4" controls playsinline preload="metadata" aria-labelledby="task-1"></video>
     </div>
   </article>
   <article class="task" aria-labelledby="task-2">
-    <h3 id="task-2">液体定点滴加</h3>
+    <h3 id="task-2">滴管液体转移</h3>
     <p class="task-description">机械臂调整滴液工具的位置，完成定点滴加。</p>
     <div class="stage">
       <video src="滴液.mp4" controls playsinline preload="metadata" aria-labelledby="task-2"></video>
     </div>
   </article>
   <article class="task" aria-labelledby="task-3">
-    <h3 id="task-3">挤压式液体分配</h3>
+    <h3 id="task-3">洗瓶定向喷水</h3>
     <p class="task-description">机械臂通过按压完成液体出液操作。</p>
     <div class="stage">
       <video src="挤液体.mp4" controls playsinline preload="metadata" aria-labelledby="task-3"></video>
     </div>
   </article>
   <article class="task" aria-labelledby="task-4">
-    <h3 id="task-4">板面擦拭作业</h3>
+    <h3 id="task-4">板面擦拭</h3>
     <p class="task-description">机械臂在板面上移动擦拭工具，完成表面擦拭。</p>
     <div class="stage">
       <video src="擦黑板.mp4" controls playsinline preload="metadata" aria-labelledby="task-4"></video>
