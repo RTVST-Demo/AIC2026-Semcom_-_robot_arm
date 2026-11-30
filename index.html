@@ -26,16 +26,6 @@
     @media(max-width:1000px){.task-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.chart-grid{grid-template-columns:1fr}.chart-card svg{max-width:600px;margin:auto}}
     @media(max-width:1000px){.task-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
     @media(max-width:620px){main{padding:0 16px 50px}.hero{padding:50px 10px 45px}.eyebrow{font-size:.7rem}.task-grid{gap:8px}.task-card video{height:130px}.task-copy{padding:11px}.task-copy h3{font-size:.9rem}.task-copy p{font-size:.76rem}.pipeline{grid-template-columns:repeat(2,1fr)}.abstract{padding:20px}.result-task{padding:16px}}
-    .architecture-figure {
-      margin: 0;
-      padding: clamp(8px, 2vw, 24px);
-      border: 1px solid #dce8f0;
-      border-radius: 16px;
-      background: #fff;
-      box-shadow: 0 8px 24px #1645670b;
-    }
-    .architecture-figure a { display: block; }
-    .architecture-figure img { display: block; width: 100%; height: auto; }
   </style>
 </head>
 <body>
@@ -55,10 +45,8 @@
     </section>
     <section aria-labelledby="architecture-title">
       <h2 id="architecture-title">系统架构</h2>
-      <figure class="architecture-figure">
-        <a href="架构.png" target="_blank" rel="noopener" aria-label="查看系统架构原图">
-          <img src="架构.png" alt="端—边—云协同语义通信与机器人自主作业系统架构图">
-        </a>
+      <figure style="margin:0">
+        <img src="架构.png" alt="端—边—云协同语义通信系统架构图" style="display:block;width:100%;height:auto">
       </figure>
     </section>
     <section aria-labelledby="tasks-title">
@@ -75,10 +63,10 @@
       <h2 id="results-title">四任务仿真曲线</h2>
       <p class="section-lead">每张性能图分别展示位置、旋转与夹爪动作误差。横坐标均为实测上行码率，点旁标注编码量化参数；误差越低越好。</p>
       <div class="results" id="results">
-        <article class="result-task"><h3>试管跨架转移</h3><figure><a href="位置与旋转误差曲线/tube_rate_error.png" target="_blank" rel="noopener"><img src="位置与旋转误差曲线/tube_rate_error.png" alt="试管跨架转移任务的三幅性能曲线" loading="lazy"></a></figure></article>
-        <article class="result-task"><h3>滴管液体转移</h3><figure><a href="位置与旋转误差曲线/wash_bottle_rate_error.png" target="_blank" rel="noopener"><img src="位置与旋转误差曲线/wash_bottle_rate_error.png" alt="滴管液体转移任务的三幅性能曲线" loading="lazy"></a></figure></article>
-        <article class="result-task"><h3>洗瓶定向喷水</h3><figure><a href="位置与旋转误差曲线/spraying_rate_error.png" target="_blank" rel="noopener"><img src="位置与旋转误差曲线/spraying_rate_error.png" alt="洗瓶定向喷水任务的三幅性能曲线" loading="lazy"></a></figure></article>
-        <article class="result-task"><h3>板面擦拭</h3><figure><a href="位置与旋转误差曲线/blackbord_rate_error.png" target="_blank" rel="noopener"><img src="位置与旋转误差曲线/blackbord_rate_error.png" alt="板面擦拭任务的三幅性能曲线" loading="lazy"></a></figure></article>
+        <article class="result-task"><h3>试管跨架转移</h3><figure><a href="tube_rate_error.png" target="_blank" rel="noopener"><img src="tube_rate_error.png" alt="试管跨架转移任务的三幅性能曲线" loading="lazy"></a></figure></article>
+        <article class="result-task"><h3>滴管液体转移</h3><figure><a href="wash_bottle_rate_error.png" target="_blank" rel="noopener"><img src="wash_bottle_rate_error.png" alt="滴管液体转移任务的三幅性能曲线" loading="lazy"></a></figure></article>
+        <article class="result-task"><h3>洗瓶定向喷水</h3><figure><a href="spraying_rate_error.png" target="_blank" rel="noopener"><img src="spraying_rate_error.png" alt="洗瓶定向喷水任务的三幅性能曲线" loading="lazy"></a></figure></article>
+        <article class="result-task"><h3>板面擦拭</h3><figure><a href="blackbord_rate_error.png" target="_blank" rel="noopener"><img src="blackbord_rate_error.png" alt="板面擦拭任务的三幅性能曲线" loading="lazy"></a></figure></article>
       </div>
       <p class="note"></p>
     </section>
