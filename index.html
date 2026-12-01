@@ -16,13 +16,15 @@
     .section-lead{color:#526a7d;margin:-10px 0 25px}.abstract{background:#fff;border:1px solid #dbe8f1;border-left:5px solid #13a4b7;border-radius:14px;padding:26px 30px;box-shadow:0 12px 32px #1645670b}
     .abstract p{margin:0 0 13px}.abstract p:last-child{margin:0}.note{color:#557086;font-size:.9rem}
     .pipeline{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:22px}.step{background:#e8f4fb;border-radius:12px;padding:17px 14px;text-align:center;color:#155277;font-weight:700}
-    .task-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}.task-card{background:#fff;border:1px solid #dce8f0;border-radius:16px;overflow:hidden;box-shadow:0 8px 24px #1645670b;min-width:0}
-    .task-card img{width:100%;height:205px;object-fit:cover;display:block;background:#dce9f2}.task-copy{padding:15px 16px 18px}.task-copy h3{font-size:1.05rem;color:#0d4a76;margin:0 0 6px}.task-copy p{font-size:.88rem;color:#587083;margin:0;min-height:3em}
+    .task-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;align-items:start}.task-card{background:#fff;border:1px solid #dce8f0;border-radius:16px;overflow:hidden;box-shadow:0 8px 24px #1645670b;min-width:0}
+    .task-media{display:block;background:#eef4f8}.task-card img{display:block;width:100%;max-width:100%;height:auto}.task-copy{padding:15px 16px 18px}.task-copy h3{font-size:1.05rem;color:#0d4a76;margin:0 0 6px}.task-copy p{font-size:.88rem;color:#587083;margin:0}
     .results{display:grid;gap:24px}.result-task{background:#fff;border:1px solid #dce8f0;border-radius:18px;padding:25px;box-shadow:0 8px 24px #1645670a}.result-task h3{margin:0 0 8px;color:#0d4a76;font-size:1.25rem}
     .result-task figure{margin:18px 0 0}.result-task img{display:block;width:100%;height:auto;border:1px solid #e4edf4;border-radius:10px}.result-task figcaption{margin-top:10px;color:#526a7d;font-size:.88rem}
     footer{margin-top:70px;border-top:1px solid #d7e6ef;padding:26px 0;text-align:center;color:#688092;font-size:.88rem}
-    @media(max-width:1000px){.task-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-    @media(max-width:620px){main{padding:0 16px 50px}.hero{padding:50px 10px 45px}.eyebrow{font-size:.7rem}.task-grid{gap:8px}.task-card img{height:130px}.task-copy{padding:11px}.task-copy h3{font-size:.9rem}.task-copy p{font-size:.76rem}.pipeline{grid-template-columns:repeat(2,1fr)}.abstract{padding:20px}.result-task{padding:16px}}
+    .architecture{margin:0;padding:20px;background:#fff;border:1px solid #dce8f0;border-radius:16px}
+    .architecture a{display:block}.architecture img{display:block;width:100%;height:auto}
+    @media(max-width:760px){.task-grid{grid-template-columns:repeat(4,minmax(220px,1fr));overflow-x:auto;padding-bottom:12px}}
+    @media(max-width:620px){main{padding:0 16px 50px}.hero{padding:50px 10px 45px}.eyebrow{font-size:.7rem}.task-grid{gap:20px}.architecture{padding:10px}.task-copy{padding:11px}.task-copy h3{font-size:.9rem}.task-copy p{font-size:.76rem}.pipeline{grid-template-columns:repeat(2,1fr)}.abstract{padding:20px}.result-task{padding:16px}}
   </style>
 </head>
 <body>
@@ -47,18 +49,44 @@
       </div>
     </section>
 
+    <section aria-labelledby="architecture-title">
+      <h2 id="architecture-title">云-边-端整体架构图</h2>
+      <figure class="architecture">
+        <a href="./架构.png" target="_blank" rel="noopener">
+          <img src="./archi.png" alt="云-边-端协同系统整体架构图" loading="lazy">
+        </a>
+      </figure>
+    </section>
+
     <section aria-labelledby="tasks-title">
       <h2 id="tasks-title">四项自主作业任务</h2>
       <div class="task-grid">
-        <img src="./试管转移.gif" alt="试管跨架转移动画">
-        <img src="./滴管滴液.gif" alt="滴管液体转移动画">
-        <img src="./洗瓶喷水.gif" alt="洗瓶定向喷水动画">
-        <img src="./板面擦拭.gif" alt="板面擦拭动画">
-        
-       
+        <article class="task-card">
+          <a class="task-media" href="./试管转移.gif" target="_blank" rel="noopener" aria-label="查看试管跨架转移原尺寸动画">
+            <img src="./试管转移.gif" alt="试管跨架转移动画" loading="lazy">
+          </a>
+          <div class="task-copy"><h3>试管跨架转移</h3><p>抓取试管、跨架搬运、对孔插放与稳定释放。</p></div>
+        </article>
+        <article class="task-card">
+          <a class="task-media" href="./滴管滴液.gif" target="_blank" rel="noopener" aria-label="查看滴管液体转移原尺寸动画">
+            <img src="./滴管滴液.gif" alt="滴管液体转移动画" loading="lazy">
+          </a>
+          <div class="task-copy"><h3>滴管液体转移</h3><p>对准目标容器，完成吸取、移动与定量滴放。</p></div>
+        </article>
+        <article class="task-card">
+          <a class="task-media" href="./洗瓶喷水.gif" target="_blank" rel="noopener" aria-label="查看洗瓶定向喷水原尺寸动画">
+            <img src="./洗瓶喷水.gif" alt="洗瓶定向喷水动画" loading="lazy">
+          </a>
+          <div class="task-copy"><h3>洗瓶定向喷水</h3><p>调整喷嘴姿态并控制挤压、喷水与释放。</p></div>
+        </article>
+        <article class="task-card">
+          <a class="task-media" href="./板面擦拭.gif" target="_blank" rel="noopener" aria-label="查看板面擦拭原尺寸动画">
+            <img src="./板面擦拭.gif" alt="板面擦拭动画" loading="lazy">
+          </a>
+          <div class="task-copy"><h3>板面擦拭</h3><p>保持接触状态，完成板面覆盖和换向擦拭。</p></div>
+        </article>
       </div>
     </section>
-
     <section aria-labelledby="results-title">
       <h2 id="results-title">四任务实测曲线</h2>
       <p class="section-lead">每张性能图分别展示位置、旋转与夹爪动作误差。横坐标均为实测上行 IPv4 码率，点旁标注编码 QP；误差越低越好。</p>
@@ -75,3 +103,5 @@
   </main>
 </body>
 </html>
+
+
